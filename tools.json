@@ -1,0 +1,17 @@
+[
+  {"name": "ChatGPT", "category": "Тексты", "url": "https://chatgpt.com", "description": "Универсальный чат для текстов, анализа файлов и идей."},
+  {"name": "Claude", "category": "Тексты", "url": "https://claude.ai", "description": "Хорош для длинных документов и аккуратных пересказов."},
+  {"name": "Gemini", "category": "Тексты", "url": "https://gemini.google.com", "description": "Быстрый поиск и работа с контекстом больших статей."},
+  {"name": "GigaChat", "category": "Тексты", "url": "https://giga.chat", "description": "Российская модель, оплата в рублях, без VPN."},
+  {"name": "Perplexity", "category": "Тексты", "url": "https://www.perplexity.ai", "description": "Поиск с ответами и ссылками на источники."},
+  {"name": "Kandinsky", "category": "Картинки", "url": "https://kandinsky.io", "description": "Генерация изображений на русском, оплата в рублях."},
+  {"name": "Midjourney", "category": "Картинки", "url": "https://www.midjourney.com", "description": "Качественная генерация иллюстраций и концептов."},
+  {"name": "Leonardo.Ai", "category": "Картинки", "url": "https://leonardo.ai", "description": "Генерация изображений с большим набором стилей."},
+  {"name": "Runway", "category": "Видео", "url": "https://runwayml.com", "description": "Генерация и редактирование коротких видео."},
+  {"name": "Kling", "category": "Видео", "url": "https://klingai.com", "description": "Текст-в-видео и видео-в-видео."},
+  {"name": "GitHub Copilot", "category": "Код", "url": "https://github.com/features/copilot", "description": "Помощник по коду прямо в редакторе."},
+  {"name": "Cursor", "category": "Код", "url": "https://www.cursor.com", "description": "Редактор с ИИ-агентом для правки целого проекта."},
+  {"name": "Zapier", "category": "Автоматизация", "url": "https://zapier.com", "description": "Связка сервисов без кода: триггеры и действия."},
+  {"name": "Make", "category": "Автоматизация", "url": "https://www.make.com", "description": "Визуальные сценарии автоматизации для бизнеса."},
+  {"name": "NotebookLM", "category": "Автоматизация", "url": "https://notebooklm.google.com", "description": "Работа с своими документами: вопросы, конспекты, подкасты."}
+]
