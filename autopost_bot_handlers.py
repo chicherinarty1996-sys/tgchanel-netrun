@@ -54,7 +54,7 @@ async def publish_all_cmd(message: Message, bot: Bot) -> None:
         return
     for draft in drafts:
         await publish_one(bot, draft)
-    from autoposter.worker import _write_drafts
+    from worker import _write_drafts
 
     _write_drafts([])
     await message.answer(f"Опубликовано: {len(drafts)}")
