@@ -6,7 +6,7 @@ import re
 
 import httpx
 
-from autoposter.sources import RawItem
+from sources import RawItem
 from config import settings
 
 BANNED_WORDS = (
